@@ -62,9 +62,17 @@ Create an Android mobile application that can send pictures to a server app for 
 
 ## Blog Title
 
+Classify images sent from your phone app on Watson's Visual Recognition.
+
 ## Blog Author
 
+Scott D'Angelo
+
 ## Blog Content
+
+The implementation of Machine Learing is continuing to transform the world of artificial intelligence. One area where we've seen great impact is Visual Recognition. By using a supervised learning method, we can train a Visual Recognition classifer to identify classes of images by providing positive and negative examples, and letting the machine learning algorithms create the classifiers.
+The IBM Cloud offers a variety of cognitive tools for implementing Artificial Intelligence solutions. One of these is Visual Recognition, which offers the ability to create custom classifiers by uploading sample images. We can make use of this to implement an interesting use case for the insurance industry: creating a custom classifier for analyzing vehicle damage.
+Imagine your auto insurance company wants a mobile phone app to distribute to it's customers. The app could take a picture of some Vehicle damage, send the info to the insurance company, and recieve a classification of the damage. For a production app, more logic could be added to provide the customer with info about deductables, coverage, and next steps to take. In our Code Pattern for the Watson Vehicle Damage Analyzer we demonstrate the simple case of build a custom classifier, deploying a server to recive uploaded images and send back classification info, and building an Android phone app to take pictures and send to the server. Check it out at https://developer.ibm.com/code/patterns .
 
 # Links
 
